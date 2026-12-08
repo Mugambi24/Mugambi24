@@ -1,175 +1,178 @@
-<!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,60:13315C,100:F5A623&height=200&section=header&text=Mugambi%20Isaiah&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Bioinformatics%20%E2%80%A2%20Computational%20Genomics%20%E2%80%A2%20AI%20for%20Precision%20Medicine&descSize=17&descAlignY=58&animation=fadeIn" alt="Mugambi Isaiah banner" width="100%"/>
-</p>
-
-<!-- Animated typing line -->
-<p align="center">
-  <a href="https://mugambi24.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=F5A623&center=true&vCenter=true&width=640&lines=Decoding+life%2C+one+gene%2C+one+code+at+a+time.;MSc+Bioinformatics+%26+Genomic+Medicine+%40+Aston;Genomics+%E2%80%A2+scRNA-seq+%E2%80%A2+GWAS+%E2%80%A2+AMR+%E2%80%A2+ML;Allan+%26+Nesta+Ferguson+Scholar+2026" alt="Typing intro"/>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:13315C,100:F5A623&height=210&section=header&text=Mugambi%20Isaiah&fontSize=54&fontColor=FFFFFF&fontAlignY=35&desc=Bioinformatician%20%7C%20Computational%20Genomics%20%7C%20AI%20for%20Precision%20Medicine&descSize=17&descAlignY=57&animation=fadeIn" alt="Mugambi Isaiah: Bioinformatician" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://mugambi24.github.io"><img src="https://img.shields.io/badge/Portfolio-mugambi24.github.io-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"/></a>
-  <a href="https://www.linkedin.com/in/mugambi-isaiah-230593150/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/IMugambiKe"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=1000&color=F5A623&center=true&vCenter=true&width=680&lines=Turning+sequencing+data+into+clinical+insight;NGS+%E2%80%A2+scRNA-seq+%E2%80%A2+GWAS+%E2%80%A2+AMR+%E2%80%A2+Machine+Learning;Reproducible+pipelines+on+HPC+%E2%80%94+from+raw+reads+to+results;Decoding+life%2C+one+gene%2C+one+code+at+a+time." alt="Turning sequencing data into clinical insight"/>
+</p>
+
+<p align="center">
+  <a href="https://mugambi24.github.io"><img src="https://img.shields.io/badge/Portfolio-mugambi24.github.io-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mugambi-isaiah-230593150/"><img src="https://img.shields.io/badge/LinkedIn-Mugambi%20Isaiah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:isaiahmugambi30@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://x.com/IMugambiKe"><img src="https://img.shields.io/badge/X-@IMugambiKe-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mugambi24&label=Profile%20views&color=0B1F3A&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20bioinformatics%20roles%20%26%20PhD%20opportunities-2EA043?style=flat-square" alt="Open to opportunities"/>
+  <img src="https://img.shields.io/badge/Based%20in-Birmingham%2C%20UK-0B1F3A?style=flat-square" alt="Based in Birmingham, UK"/>
 </p>
 
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>8,616</h2><sub>bacterial isolates modelled<br/>for AMR prediction</sub></td>
+    <td align="center" width="25%"><h2>0.93</h2><sub>median balanced accuracy<br/>across 34 antibiotics</sub></td>
+    <td align="center" width="25%"><h2>HPC</h2><sub>Seurat &amp; GWAS workflows<br/>on a SLURM cluster</sub></td>
+    <td align="center" width="25%"><h2>1 of 3</h2><sub>Allan &amp; Nesta Ferguson<br/>Scholars, Africa &amp; India</sub></td>
+  </tr>
+</table>
+
 ---
 
-## 🧬 About me
+### About
 
-I'm a **bioinformatician and molecular biologist** completing an **MSc in Bioinformatics and Genomic Medicine at Aston University** (2027), as an **Allan and Nesta Ferguson Scholar**, one of three students selected from across Africa and India. I came to genomics through wet-lab molecular biology and a background in **mathematics, biology and IT**, and I build **reproducible, HPC-scale pipelines** that turn sequencing data into answers that matter for patients.
+I'm a **bioinformatician with wet-lab roots**. I started in a molecular biology lab, and I'm now completing an **MSc in Bioinformatics & Genomic Medicine at Aston University** (graduating 2027) as an **Allan & Nesta Ferguson Scholar**. With a foundation in **mathematics, biology and IT**, I build **reproducible, well-documented pipelines** that take sequencing data from raw reads to results a clinician or scientist can act on.
 
-🔭 **Working on:** single-cell transcriptomics of liver cirrhosis, and ML prediction of antimicrobial resistance
-🎯 **Aiming for:** clinical bioinformatics and genomic-medicine research (NHS / PhD)
-🌍 **Also:** STEM mentor with Young Scientists Kenya, supervising projects to national level
-💬 **Ask me about:** NGS pipelines, variant analysis, scRNA-seq, GWAS, and ML for genomics
+**What I bring to a team**
+
+- **End-to-end NGS analysis:** QC, alignment, variant calling, annotation and interpretation
+- **Single-cell & population genomics:** Seurat integration and GWAS on 1000 Genomes data, run at scale on HPC
+- **Machine learning done carefully:** leakage-aware validation, model cards and honest error analysis
+- **Clear communication:** a trained science educator who has mentored students to national science festivals
 
 ---
 
-## 🚀 Featured projects
+### Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🦠 <a href="https://github.com/Mugambi24/Ecoli-AMR-Genomics-ML">E. coli AMR Genomics + ML</a></h3>
-      <p>Screens public <i>E. coli</i> genomes for resistance genes and point mutations with AMRFinderPlus, then trains models on <b>8,616 isolates</b> to predict lab resistance across <b>34 antibiotics</b>.</p>
-      <p>📈 Median balanced accuracy <b>0.93</b> (SNP-cluster-grouped CV) · <b>88%</b> agreement with lab results on held-out genomes</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/AMRFinderPlus-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/QUAST-0B1F3A?style=flat-square"/>
-      </p>
+      <a href="https://github.com/Mugambi24/Ecoli-AMR-Genomics-ML"><b>E. coli Antimicrobial Resistance: Genomics + ML</b></a><br/>
+      <sub><code>Python</code> <code>scikit-learn</code> <code>AMRFinderPlus</code> <code>QUAST</code></sub>
+      <p>Screens public <i>E. coli</i> genomes for resistance genes and mutations, then predicts lab-tested resistance to 34 antibiotics from genotype.</p>
+      <ul>
+        <li>Trained on <b>8,616 isolates</b> with SNP-cluster-grouped CV to prevent leakage</li>
+        <li><b>0.93</b> median balanced accuracy; <b>88%</b> agreement on held-out genomes</li>
+        <li>Model card, error analysis and limitations documented</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🫀 Liver scRNA-seq: healthy vs cirrhotic <sub><code>in progress</code></sub></h3>
-      <p>Seurat integration analysis of <b>GSE136103</b> (Ramachandran <i>et al.</i>, 2019), run on Aston's HPC, to map the cell populations that change in human liver cirrhosis.</p>
-      <p>🔬 QC → integration → clustering → annotation → differential expression</p>
-      <p>
-        <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Seurat-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/HPC%20%2F%20SLURM-F5A623?style=flat-square"/>
-      </p>
+      <b>Human Liver Cirrhosis: Single-cell RNA-seq</b> <img src="https://img.shields.io/badge/in%20progress-F5A623?style=flat-square" alt="in progress"/><br/>
+      <sub><code>R</code> <code>Seurat</code> <code>HPC / SLURM</code></sub>
+      <p>Integrates healthy and cirrhotic human liver scRNA-seq data (GSE136103, Ramachandran <i>et al.</i>, 2019) to identify the cell populations that change in fibrosis.</p>
+      <ul>
+        <li>QC → integration → clustering → annotation → differential expression</li>
+        <li>Runs end-to-end on the Aston HPC cluster</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧫 <a href="https://github.com/Mugambi24/SARS_CoV2_Bioinformatics_Project">SARS-CoV-2 Genomic Surveillance</a></h3>
-      <p>End-to-end NGS workflow on public SRA samples: read QC, alignment to Wuhan-Hu-1, BAM processing and variant calling for viral genomic surveillance.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastQC%20%2B%20MultiQC-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/BWA--MEM-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Samtools-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/FreeBayes-0B1F3A?style=flat-square"/>
-      </p>
+      <a href="https://github.com/Mugambi24/SARS_CoV2_Bioinformatics_Project"><b>SARS-CoV-2 Genomic Surveillance Pipeline</b></a><br/>
+      <sub><code>FastQC</code> <code>BWA-MEM</code> <code>Samtools</code> <code>FreeBayes</code></sub>
+      <p>A reproducible NGS workflow on public SRA samples: read QC, alignment to Wuhan-Hu-1, BAM processing and variant calling for viral surveillance.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/Mugambi24/EDA_Protein_Consequences">EDA Protein Consequences</a></h3>
-      <p>Reproducible Python workflows for <i>EDA</i>-A1/A2 coding consequences, calibrated RNA evidence, longitudinal inference and probabilistic haplotype phasing, with a full test suite.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Probabilistic%20inference-F5A623?style=flat-square"/>
-      </p>
+      <a href="https://github.com/Mugambi24/EDA_Protein_Consequences"><b>EDA Protein Consequences & Haplotype Phasing</b></a><br/>
+      <sub><code>Python</code> <code>pytest</code> <code>Probabilistic inference</code></sub>
+      <p>Transcript-aware workflows for <i>EDA</i>-A1/A2 coding consequences, calibrated RNA evidence and probabilistic phase reconstruction, with a full test suite.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/Mugambi24/BLAST-Tool-Integrating-R-Python-and-Linux-Tools">EDA Protein Analysis with BLASTP</a></h3>
-      <p>Compares human ectodysplasin-A with vertebrate orthologues, benchmarking NCBI Web BLASTP against a reproducible local BLAST+ workflow, with validation in R and Python.</p>
-      <p>
-        <img src="https://img.shields.io/badge/BLAST%2B-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/R%20%2F%20ggplot2-276DC3?style=flat-square&logo=r&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-      </p>
+      <a href="https://github.com/Mugambi24/BLAST-Tool-Integrating-R-Python-and-Linux-Tools"><b>Comparative Protein Analysis with BLAST+</b></a><br/>
+      <sub><code>BLAST+</code> <code>R / ggplot2</code> <code>Python</code> <code>Linux</code></sub>
+      <p>Benchmarks NCBI Web BLASTP against a reproducible local BLAST+ workflow to compare human ectodysplasin-A with vertebrate orthologues.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 GWAS on 1000 Genomes (EAS) <sub><code>coming soon</code></sub></h3>
-      <p>An HPC workflow for genome-wide association analysis on East Asian samples from the 1000 Genomes Project: QC, population structure and association testing.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PLINK-0B1F3A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
-        <img src="https://img.shields.io/badge/HPC%20%2F%20SLURM-F5A623?style=flat-square"/>
-      </p>
+      <b>GWAS on 1000 Genomes (East Asian)</b> <img src="https://img.shields.io/badge/coming%20soon-13315C?style=flat-square" alt="coming soon"/><br/>
+      <sub><code>PLINK</code> <code>Bash</code> <code>HPC / SLURM</code></sub>
+      <p>An HPC association-study workflow covering sample and variant QC, population structure and association testing.</p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://mugambi24.github.io"><b>🌐 See the full portfolio, consultancy and STEM outreach at mugambi24.github.io →</b></a>
+  <a href="https://mugambi24.github.io"><img src="https://img.shields.io/badge/View%20full%20portfolio%20%E2%86%92-0B1F3A?style=for-the-badge" alt="View full portfolio"/></a>
 </p>
 
 ---
 
-## 🛠️ Toolkit
+### Technical skills
 
-**Languages & environments**
+<table>
+  <tr>
+    <td width="24%"><b>Languages &amp; environment</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,r,bash,linux,git,github,vscode,docker&theme=dark" alt="Python, R, Bash, Linux, Git, GitHub, VS Code, Docker"/></td>
+  </tr>
+  <tr>
+    <td><b>Genomics &amp; NGS</b></td>
+    <td>FastQC · MultiQC · BWA · Bowtie2 · STAR · Samtools · FreeBayes · SPAdes · QUAST · variant annotation · VCF/FASTA</td>
+  </tr>
+  <tr>
+    <td><b>Transcriptomics &amp; population genetics</b></td>
+    <td>Bulk RNA-seq · scRNA-seq (Seurat) · GWAS (PLINK) · 1000 Genomes</td>
+  </tr>
+  <tr>
+    <td><b>Pathogen genomics</b></td>
+    <td>AMRFinderPlus · NCBI Pathogen Detection · viral variant surveillance</td>
+  </tr>
+  <tr>
+    <td><b>Protein &amp; structure</b></td>
+    <td>BLAST+ · InterProScan · UniProt · MEGA · AlphaFold · PyMOL</td>
+  </tr>
+  <tr>
+    <td><b>Machine learning &amp; data</b></td>
+    <td>scikit-learn · PyTorch · TensorFlow · pandas · Matplotlib · Seaborn · ggplot2 · Jupyter</td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>HPC / SLURM · Conda · Git · reproducible, documented workflows</td>
+  </tr>
+</table>
+
+---
+
+### Education &amp; highlights
+
+| | |
+|---|---|
+| 🎓 **MSc Bioinformatics & Genomic Medicine**, Aston University, UK | 2026 – 2027 |
+| 🏅 **Allan & Nesta Ferguson Scholarship**, one of three students selected from Africa and India | 2026 |
+| 🎓 **BEd Science (Mathematics, Biology, IT)**, Second Class Upper Division, Kenya | |
+| 🧪 **Molecular biology laboratory experience**, the wet-lab foundation for my genomic analysis | |
+| 🏆 **STEM mentor, Young Scientists Kenya**: supervised a student project at the Kenya National Research Festival | 2024 |
+
+---
+
+### Research interests
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,bash,linux,git,github,vscode,docker&theme=dark" alt="Languages and tools"/>
-</p>
-
-**Bioinformatics**
-
-<p>
-  <img src="https://img.shields.io/badge/RNA--seq-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/scRNA--seq%20(Seurat)-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/GWAS%20(PLINK)-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Variant%20calling%20%26%20annotation-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/BWA%20%7C%20Bowtie2%20%7C%20STAR-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SPAdes%20%7C%20QUAST-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Samtools%20%7C%20FreeBayes-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/BLAST%20%7C%20InterProScan%20%7C%20MEGA-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AlphaFold%20%7C%20PyMOL%20%7C%20UniProt-0B1F3A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AMRFinderPlus-0B1F3A?style=flat-square"/>
-</p>
-
-**Machine learning & data**
-
-<p>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib%20%7C%20Seaborn-11557C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ggplot2-276DC3?style=flat-square&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-</p>
-
-**Infrastructure:** HPC / SLURM (Aston University cluster) · Conda · reproducible workflows · Git version control
-
----
-
-## 🔬 Research interests
-
-`Genomic medicine` · `Variant effect prediction in African genomes` · `Multi-omics integration` · `Single-cell biology` · `Antimicrobial resistance` · `AI for protein function & drug repurposing`
-
----
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mugambi24&hide_border=true&background=0B1F3A&ring=F5A623&fire=F5A623&currStreakLabel=F5A623&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9D3E3&stroke=13315C" alt="GitHub streak"/>
+  <img src="https://img.shields.io/badge/Clinical%20genomics-0B1F3A?style=flat-square" alt="Clinical genomics"/>
+  <img src="https://img.shields.io/badge/Variant%20effect%20prediction%20in%20African%20genomes-0B1F3A?style=flat-square" alt="Variant effect prediction in African genomes"/>
+  <img src="https://img.shields.io/badge/Single--cell%20biology-0B1F3A?style=flat-square" alt="Single-cell biology"/>
+  <img src="https://img.shields.io/badge/Antimicrobial%20resistance-0B1F3A?style=flat-square" alt="Antimicrobial resistance"/>
+  <img src="https://img.shields.io/badge/Multi--omics%20integration-0B1F3A?style=flat-square" alt="Multi-omics integration"/>
+  <img src="https://img.shields.io/badge/AI%20for%20precision%20medicine-F5A623?style=flat-square" alt="AI for precision medicine"/>
 </p>
 
 ---
 
-## 🤝 Let's collaborate
-
-I'm open to **clinical bioinformatics roles, research collaborations, PhD opportunities and volunteer projects** in the UK and Africa. The quickest way to reach me is [email](mailto:isaiahmugambi30@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mugambi-isaiah-230593150/).
+### GitHub activity
 
 <p align="center">
-  <i>"Decoding life, one gene, one code at a time."</i>
+  <img src="https://streak-stats.demolab.com?user=Mugambi24&hide_border=true&background=0B1F3A&ring=F5A623&fire=F5A623&currStreakLabel=F5A623&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9D3E3&stroke=13315C" alt="GitHub contribution streak"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Hiring in bioinformatics, genomics or computational biology?</b><br/>
+  I'd be glad to talk. Reach me by <a href="mailto:isaiahmugambi30@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/mugambi-isaiah-230593150/">LinkedIn</a>, or see more at <a href="https://mugambi24.github.io">mugambi24.github.io</a>.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5A623,40:13315C,100:0B1F3A&height=110&section=footer" alt="footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5A623,45:13315C,100:0B1F3A&height=110&section=footer" alt="" width="100%"/>
 </p>
