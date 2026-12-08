@@ -27,10 +27,10 @@
 
 I'm a **bioinformatician and molecular biologist** completing an **MSc in Bioinformatics and Genomic Medicine at Aston University** (2027), as an **Allan and Nesta Ferguson Scholar**, one of three students selected from across Africa and India. I came to genomics through wet-lab molecular biology and a background in **mathematics, biology and IT**, and I build **reproducible, HPC-scale pipelines** that turn sequencing data into answers that matter for patients.
 
-- 🔭 **Working on:** single-cell transcriptomics of liver cirrhosis, and ML prediction of antimicrobial resistance
-- 🎯 **Aiming for:** clinical bioinformatics and genomic-medicine research (NHS / PhD)
-- 🌍 **Also:** STEM mentor with Young Scientists Kenya, supervising projects to national level
-- 💬 **Ask me about:** NGS pipelines, variant analysis, scRNA-seq, GWAS, and ML for genomics
+🔭 **Working on:** single-cell transcriptomics of liver cirrhosis, and ML prediction of antimicrobial resistance
+🎯 **Aiming for:** clinical bioinformatics and genomic-medicine research (NHS / PhD)
+🌍 **Also:** STEM mentor with Young Scientists Kenya, supervising projects to national level
+💬 **Ask me about:** NGS pipelines, variant analysis, scRNA-seq, GWAS, and ML for genomics
 
 ---
 
@@ -157,14 +157,7 @@ I'm a **bioinformatician and molecular biologist** completing an **MSc in Bioinf
 ## 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mugambi24&show_icons=true&hide_border=true&bg_color=0B1F3A&title_color=F5A623&icon_color=F5A623&text_color=FFFFFF&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mugambi24&layout=compact&hide_border=true&bg_color=0B1F3A&title_color=F5A623&text_color=FFFFFF&langs_count=6" alt="Top languages"/>
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Mugambi24&hide_border=true&background=0B1F3A&ring=F5A623&fire=F5A623&currStreakLabel=F5A623&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9D3E3&stroke=13315C" alt="GitHub streak"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mugambi24&bg_color=0B1F3A&color=FFFFFF&line=F5A623&point=FFFFFF&area=true&area_color=F5A623&hide_border=true" alt="Contribution graph"/>
 </p>
 
 ---
